@@ -1,22 +1,22 @@
 {
   "stats": {
-    "last_update": "2026-11-30T00:40:52.270583",
-    "total_orders": 254,
+    "last_update": "2026-11-30T09:44:06.329994",
+    "total_orders": 270,
     "orders_by_site": {
-      "IT": 217,
-      "FR": 23,
-      "ES": 11,
-      "AT": 3,
+      "IT": 226,
+      "FR": 26,
+      "ES": 12,
+      "AT": 5,
       "CH": 0,
-      "BE": 0
+      "BE": 1
     },
     "revenue_by_site": {
-      "IT": 29269.24000000001,
-      "FR": 2001.3000000000002,
-      "ES": 736.2,
-      "AT": 157.0,
+      "IT": 30536.49000000001,
+      "FR": 2156.3500000000004,
+      "ES": 850.2,
+      "AT": 308.05,
       "CH": 0,
-      "BE": 0
+      "BE": 32.0
     }
   },
   "orders": [
@@ -9539,6 +9539,591 @@
           "quantity": 1,
           "price": 47.0,
           "total": 47.0
+        }
+      ]
+    },
+    {
+      "id": 98112,
+      "number": "IT-98112",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T11:26:54",
+      "date_completed": "2026-11-30T11:20:40",
+      "total": 146.0,
+      "subtotal": 146.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "Aldora",
+        "last_name": "Gurashi",
+        "email": "aldoragurashi80@gmail.com",
+        "city": "",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 3146,
+          "name": "Borsa a tracolla con catena ROCK - Nero",
+          "sku": "8052991253875",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 146.0,
+          "total": 146.0
+        }
+      ]
+    },
+    {
+      "id": 98115,
+      "number": "IT-98115",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T19:42:29",
+      "date_completed": "2026-11-30T09:43:24",
+      "total": 165.0,
+      "subtotal": 165.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 75,
+        "first_name": "Luigia",
+        "last_name": "Bianco",
+        "email": "ginabianco78@gmail.com",
+        "city": "Casalnuovo di Napoli",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93892,
+          "name": "Borsa a Mano Braccialini ROCK Grande - Nero",
+          "sku": "8052991268763",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 165.0,
+          "total": 165.0
+        }
+      ]
+    },
+    {
+      "id": 98116,
+      "number": "IT-98116",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T20:05:51",
+      "date_completed": "2026-11-30T09:43:20",
+      "total": 65.55,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 3.45,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 75,
+        "first_name": "Luigia",
+        "last_name": "Bianco",
+        "email": "ginabianco78@gmail.com",
+        "city": "Casalnuovo di Napoli",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 97501,
+          "name": "Portafoglio Braccialini ROCK Love - Nero",
+          "sku": "8052991222390",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 65.55,
+          "total": 65.55
+        }
+      ]
+    },
+    {
+      "id": 98114,
+      "number": "IT-98114",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T12:36:40",
+      "date_completed": "2026-11-30T09:40:30",
+      "total": 158.0,
+      "subtotal": 158.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Cinzia",
+        "last_name": "Vetrano",
+        "email": "cinziavetrano@tiscali.it",
+        "city": "Giulianova",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93659,
+          "name": "Zaino Braccialini AMY PATCHWORK - Nero",
+          "sku": "8052991272173",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 158.0,
+          "total": 158.0
+        }
+      ]
+    },
+    {
+      "id": 98111,
+      "number": "IT-98111",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T05:21:24",
+      "date_completed": "2026-11-30T09:38:52",
+      "total": 199.5,
+      "subtotal": 210.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 10.5,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 74,
+        "first_name": "Filomeno",
+        "last_name": "COVELLUZZI",
+        "email": "fcovelluzzi@alice.it",
+        "city": "San Michele Di Serino",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 84955,
+          "name": "Borsa Farfalla Braccialini TEMINI - Multicolore",
+          "sku": "8052991260637",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 199.5,
+          "total": 199.5
+        }
+      ]
+    },
+    {
+      "id": 98109,
+      "number": "IT-98109",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-28T09:03:14",
+      "date_completed": "2026-11-30T09:37:19",
+      "total": 169.4,
+      "subtotal": 172.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 8.6,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "Luca",
+        "last_name": "Caparrua",
+        "email": "l.c.decorazioni@gmail.com",
+        "city": "",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93800,
+          "name": "Borsa a Mano Braccialini CARTOLINE Firenze - Multicolore",
+          "sku": "8052991268381",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 163.4,
+          "total": 163.4
+        }
+      ]
+    },
+    {
+      "id": 98102,
+      "number": "IT-98102",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-27T19:57:52",
+      "date_completed": "2026-11-30T09:35:37",
+      "total": 179.0,
+      "subtotal": 179.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "marialaura",
+        "last_name": "talocco",
+        "email": "taloccom@gmail.com",
+        "city": "Fondi",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93721,
+          "name": "Borsa a Mano Braccialini BETH STRASS Piccola - Bordeaux",
+          "sku": "8052991273903",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 179.0,
+          "total": 179.0
+        }
+      ]
+    },
+    {
+      "id": 98113,
+      "number": "IT-98113",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T12:19:59",
+      "date_completed": "2026-11-30T09:33:28",
+      "total": 105.0,
+      "subtotal": 105.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "gerarda",
+        "last_name": "santoro",
+        "email": "davide.cassese84@gmail.com",
+        "city": "Cesano Boscone",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 9942,
+          "name": "OLIMPIA Borsa a mano in pelle - Misura piccola - Cognac",
+          "sku": "8056977638700",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 105.0,
+          "total": 105.0
+        }
+      ]
+    },
+    {
+      "id": 98103,
+      "number": "IT-98103",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-27T20:49:56",
+      "date_completed": "2026-11-30T09:31:20",
+      "total": 79.8,
+      "subtotal": 84.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 4.2,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 73,
+        "first_name": "Dina",
+        "last_name": "Burmistrova",
+        "email": "dburmistrova@gmail.com",
+        "city": "Trapani",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 95691,
+          "name": "Nora Borsa a mano in pelle morbida - Talpa",
+          "sku": "8056977630247",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 79.8,
+          "total": 79.8
+        }
+      ]
+    },
+    {
+      "id": 97071,
+      "number": "FR-97071",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T21:57:12",
+      "date_completed": "2026-11-30T11:40:35",
+      "total": 61.75,
+      "subtotal": 65.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 3.25,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Laetitia",
+        "last_name": "Velluet",
+        "email": "laetitia.velluet@yahoo.fr",
+        "city": "Boulogne Billancourt",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 89144,
+          "name": "Portefeuille Femme Stromboli DuDu en Cuir - Bleu",
+          "sku": "8031847201963",
+          "brand": "DuDu Bags",
+          "quantity": 1,
+          "price": 61.75,
+          "total": 61.75
+        }
+      ]
+    },
+    {
+      "id": 97070,
+      "number": "FR-97070",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-28T17:20:29",
+      "date_completed": "2026-11-30T09:57:45",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "FLORENCE",
+        "last_name": "Chanussot",
+        "email": "florence.chanussot@gmail.com",
+        "city": "ARCHAMPS",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93869,
+          "name": "Portefeuille vertical en cuir à bouton-pression - Marron foncé",
+          "sku": "25209-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 97068,
+      "number": "FR-97068",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-27T19:31:18",
+      "date_completed": "2026-11-30T09:56:13",
+      "total": 51.3,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.7,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 28,
+        "first_name": "Hélène",
+        "last_name": "LECLERCQ",
+        "email": "helene0412@hotmail.fr",
+        "city": "MARQUILLIES",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93877,
+          "name": "Portefeuille homme classique en cuir avec porte-monnaie - Noir",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 51.3,
+          "total": 51.3
+        }
+      ]
+    },
+    {
+      "id": 95713,
+      "number": "ES-95713",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-27T21:48:25",
+      "date_completed": "2026-11-30T09:51:47",
+      "total": 114.0,
+      "subtotal": 120.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 6.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 21,
+        "first_name": "Erica",
+        "last_name": "Vidal Campos",
+        "email": "evidalcampos@gmail.com",
+        "city": "Noia",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 11494,
+          "name": "PATTY Bolso mujer de cuero convertible en mochila – Marrón Oscuro",
+          "sku": "8053830529489",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 114.0,
+          "total": 114.0
+        }
+      ]
+    },
+    {
+      "id": 97239,
+      "number": "AT-97239",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-28T09:16:11",
+      "date_completed": "2026-11-30T11:07:06",
+      "total": 93.1,
+      "subtotal": 98.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 4.9,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 53,
+        "first_name": "Andreas",
+        "last_name": "Knoflach",
+        "email": "webmaster@knoflach.com",
+        "city": "Purkersdorf",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 86866,
+          "name": "Kompaktes Kartenetui aus Leder - Schwarz",
+          "sku": "6306/GD-03",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 46.55,
+          "total": 46.55
+        },
+        {
+          "product_id": 86886,
+          "name": "Kompaktes Kartenetui aus Leder - Natur",
+          "sku": "6306/GD-88",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 46.55,
+          "total": 46.55
+        }
+      ]
+    },
+    {
+      "id": 97240,
+      "number": "AT-97240",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-28T16:51:59",
+      "date_completed": "2026-11-30T09:45:15",
+      "total": 57.95,
+      "subtotal": 61.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 3.05,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredit- oder Debitkarte",
+      "customer": {
+        "id": 0,
+        "first_name": "Elfriede",
+        "last_name": "Büntemeyer",
+        "email": "elfibuenti@icloud.com",
+        "city": "Magdeburg",
+        "country": "DE"
+      },
+      "items": [
+        {
+          "product_id": 96597,
+          "name": "TL Bag Umhängetasche aus weichem Leder - Grau",
+          "sku": "8056977631480",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 57.95,
+          "total": 57.95
+        }
+      ]
+    },
+    {
+      "id": 97205,
+      "number": "BE-97205",
+      "site": "BE",
+      "site_name": "Belgio",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-29T21:31:42",
+      "date_completed": "2026-11-30T09:50:42",
+      "total": 32.0,
+      "subtotal": 32.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredietkaart of debetkaart",
+      "customer": {
+        "id": 0,
+        "first_name": "Okan",
+        "last_name": "Aras",
+        "email": "okanaras2003@gmail.com",
+        "city": "Lommel",
+        "country": "BE"
+      },
+      "items": [
+        {
+          "product_id": 97145,
+          "name": "Sleutelhanger van leer - Zwart",
+          "sku": "8056977633873",
+          "brand": "Tuscany Leather",
+          "quantity": 2,
+          "price": 16.0,
+          "total": 32.0
         }
       ]
     }
