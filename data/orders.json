@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-11-30T23:16:47.433276",
-    "total_orders": 273,
+    "last_update": "2026-12-01T12:05:30.035910",
+    "total_orders": 276,
     "orders_by_site": {
       "IT": 229,
-      "FR": 26,
-      "ES": 12,
+      "FR": 28,
+      "ES": 13,
       "AT": 5,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
       "IT": 30908.640000000007,
-      "FR": 2156.3500000000004,
-      "ES": 850.2,
+      "FR": 2226.2500000000005,
+      "ES": 930.0,
       "AT": 308.05,
       "CH": 0,
       "BE": 32.0
@@ -10241,6 +10241,114 @@
           "quantity": 1,
           "price": 141.55,
           "total": 141.55
+        }
+      ]
+    },
+    {
+      "id": 97073,
+      "number": "FR-97073",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-01T02:19:31",
+      "date_completed": "2026-12-01T09:33:37",
+      "total": 39.9,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.1,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Carla",
+        "last_name": "Demarest",
+        "email": "demarestcarlaa@gmail.com",
+        "city": "Fleury-sur-Orne",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93865,
+          "name": "Portefeuille vertical en cuir à bouton-pression - Noir",
+          "sku": "25209-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 39.9,
+          "total": 39.9
+        }
+      ]
+    },
+    {
+      "id": 97072,
+      "number": "FR-97072",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-30T22:21:59",
+      "date_completed": "2026-12-01T09:32:14",
+      "total": 30.0,
+      "subtotal": 30.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Camille",
+        "last_name": "Couet",
+        "email": "camillecouet@yahoo.fr",
+        "city": "Rouen",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 87906,
+          "name": "Porte-clés Éléphant en cuir - Rouge",
+          "sku": "KEY-ELEF-ROS",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 30.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
+      "id": 95714,
+      "number": "ES-95714",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-30T18:38:17",
+      "date_completed": "2026-12-01T10:10:01",
+      "total": 79.8,
+      "subtotal": 84.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 4.2,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 23,
+        "first_name": "Bela",
+        "last_name": "Kostadinova",
+        "email": "belabcn0304@gmail.com",
+        "city": "Barcelona",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 86218,
+          "name": "Cartera particular de piel - Marrón",
+          "sku": "6393/GD-02",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 79.8,
+          "total": 79.8
         }
       ]
     }
