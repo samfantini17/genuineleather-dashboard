@@ -1,18 +1,18 @@
 {
   "stats": {
-    "last_update": "2026-12-02T11:13:42.237858",
-    "total_orders": 281,
+    "last_update": "2026-12-03T13:46:27.125417",
+    "total_orders": 284,
     "orders_by_site": {
-      "IT": 233,
-      "FR": 29,
+      "IT": 235,
+      "FR": 30,
       "ES": 13,
       "AT": 5,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 31349.740000000005,
-      "FR": 2280.2500000000005,
+      "IT": 31684.440000000006,
+      "FR": 2360.2500000000005,
       "ES": 930.0,
       "AT": 308.05,
       "CH": 0,
@@ -10529,6 +10529,114 @@
           "quantity": 1,
           "price": 54.0,
           "total": 54.0
+        }
+      ]
+    },
+    {
+      "id": 98148,
+      "number": "IT-98148",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-02T12:54:37",
+      "date_completed": "2026-12-03T09:43:02",
+      "total": 176.7,
+      "subtotal": 186.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 9.3,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Paola",
+        "last_name": "Cialini",
+        "email": "sofiaegiorgia17@gmail.com",
+        "city": "Ascoli Piceno",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93717,
+          "name": "Borsa a Mano Braccialini BETH STRASS Strass Neri Grande - Nero",
+          "sku": "8052991269449",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 176.7,
+          "total": 176.7
+        }
+      ]
+    },
+    {
+      "id": 98142,
+      "number": "IT-98142",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-01T23:16:54",
+      "date_completed": "2026-12-03T09:40:56",
+      "total": 158.0,
+      "subtotal": 158.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Pagamenti a rate",
+      "customer": {
+        "id": 77,
+        "first_name": "Fabio",
+        "last_name": "BIONDANI",
+        "email": "fabiobiondani@libero.it",
+        "city": "SAN BONIFACIO",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93654,
+          "name": "Zaino Braccialini AMY PATCHWORK - Marrone",
+          "sku": "8052991268046",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 158.0,
+          "total": 158.0
+        }
+      ]
+    },
+    {
+      "id": 97082,
+      "number": "FR-97082",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-03T08:21:29",
+      "date_completed": "2026-12-03T09:35:47",
+      "total": 80.0,
+      "subtotal": 80.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Paiements échelonnés",
+      "customer": {
+        "id": 29,
+        "first_name": "JASON",
+        "last_name": "Faust",
+        "email": "jasonfaust41@gmail.com",
+        "city": "vezieres",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 10466,
+          "name": "FINANCIER Exclusif portefeuille en cuir zip autour – Bordeaux",
+          "sku": "8054383736430",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 80.0,
+          "total": 80.0
         }
       ]
     }
