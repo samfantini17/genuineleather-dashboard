@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-04T17:51:45.061306",
-    "total_orders": 284,
+    "last_update": "2026-12-05T00:50:21.888023",
+    "total_orders": 290,
     "orders_by_site": {
-      "IT": 235,
-      "FR": 30,
-      "ES": 13,
+      "IT": 237,
+      "FR": 32,
+      "ES": 15,
       "AT": 5,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 31684.440000000006,
-      "FR": 2360.2500000000005,
-      "ES": 930.0,
+      "IT": 31833.240000000005,
+      "FR": 2565.2000000000003,
+      "ES": 1189.35,
       "AT": 308.05,
       "CH": 0,
       "BE": 32.0
@@ -10637,6 +10637,285 @@
           "quantity": 1,
           "price": 80.0,
           "total": 80.0
+        }
+      ]
+    },
+    {
+      "id": 98100,
+      "number": "B2B-98100",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-26T16:53:34",
+      "date_completed": "2026-12-04T17:24:22",
+      "total": 69.8,
+      "subtotal": 69.8,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 71,
+        "first_name": "Vincenza",
+        "last_name": "Rogliero",
+        "email": "amacimima@gmail.com",
+        "city": "Cervia",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94493,
+          "name": "Portafoglio in pelle con zip perimetrale - Naturale",
+          "sku": "25205-C",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 5.3,
+          "total": 10.6
+        },
+        {
+          "product_id": 94496,
+          "name": "Portafoglio in pelle con zip perimetrale - Nero",
+          "sku": "25205-N",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 5.3,
+          "total": 10.6
+        },
+        {
+          "product_id": 94499,
+          "name": "Portafoglio in pelle con zip perimetrale - Testa di Moro",
+          "sku": "25205-TM",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 5.3,
+          "total": 10.6
+        },
+        {
+          "product_id": 94503,
+          "name": "Portafoglio piccolo in pelle con portamonete esterno - Naturale",
+          "sku": "25206-C",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 4.8,
+          "total": 9.6
+        },
+        {
+          "product_id": 94507,
+          "name": "Portafoglio piccolo in pelle con portamonete esterno - Nero",
+          "sku": "25206-N",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 4.8,
+          "total": 9.6
+        },
+        {
+          "product_id": 94511,
+          "name": "Portafoglio piccolo in pelle con portamonete esterno - Testa di Moro",
+          "sku": "25206-TM",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 4.8,
+          "total": 9.6
+        },
+        {
+          "product_id": 94531,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Nero",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 2,
+          "price": 4.6,
+          "total": 9.2
+        }
+      ]
+    },
+    {
+      "id": 98150,
+      "number": "IT-98150",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-04T10:36:43",
+      "date_completed": "2026-12-04T11:17:33",
+      "total": 79.0,
+      "subtotal": 79.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Lorenzo",
+        "last_name": "D'Ascia",
+        "email": "lorenzo.dascia@gmail.com",
+        "city": "Roma",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 10586,
+          "name": "TL BAG Portafoglio/portacellulare in pelle con tracolla - Rosso Lipstick",
+          "sku": "8053830523425",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 79.0,
+          "total": 79.0
+        }
+      ]
+    },
+    {
+      "id": 97084,
+      "number": "FR-97084",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-04T16:04:20",
+      "date_completed": "2026-12-04T17:27:17",
+      "total": 85.0,
+      "subtotal": 85.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Corentin",
+        "last_name": "Dolange",
+        "email": "corentin.dolange@gmail.com",
+        "city": "Giromagny",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 96717,
+          "name": "Paris Petit sac à dos femme en cuir - Marron",
+          "sku": "8056977634535",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 85.0,
+          "total": 85.0
+        }
+      ]
+    },
+    {
+      "id": 97069,
+      "number": "FR-97069",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-28T10:54:24",
+      "date_completed": "2026-12-04T11:12:27",
+      "total": 119.95,
+      "subtotal": 119.95,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Philippe",
+        "last_name": "GODIVEAU",
+        "email": "philippe.godiveau@gmail.com",
+        "city": "CLEVILLIERS",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 84471,
+          "name": "Sac à Épaule EVA - Cuir",
+          "sku": "8435547243351",
+          "brand": "Matties",
+          "quantity": 1,
+          "price": 119.95,
+          "total": 119.95
+        }
+      ]
+    },
+    {
+      "id": 95724,
+      "number": "ES-95724",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-03T17:46:58",
+      "date_completed": "2026-12-04T11:10:18",
+      "total": 102.6,
+      "subtotal": 108.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 5.4,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Elena",
+        "last_name": "Barroso Alonso",
+        "email": "inesbaal@gmail.com",
+        "city": "Alcalá de Henares",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92651,
+          "name": "Cartera clásica de piel para hombre con monedero - Negro",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 51.3,
+          "total": 51.3
+        },
+        {
+          "product_id": 92655,
+          "name": "Cartera clásica de piel para hombre con monedero - Marrón Oscuro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 51.3,
+          "total": 51.3
+        }
+      ]
+    },
+    {
+      "id": 95723,
+      "number": "ES-95723",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-02T23:43:52",
+      "date_completed": "2026-12-04T11:08:11",
+      "total": 156.75,
+      "subtotal": 165.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 8.25,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 24,
+        "first_name": "Albert",
+        "last_name": "Casanovas Sáez",
+        "email": "albert.casanovas@proton.me",
+        "city": "Andorra la Vella",
+        "country": "AD"
+      },
+      "items": [
+        {
+          "product_id": 4228,
+          "name": "Bolso redondo IT JEWEL – Negro",
+          "sku": "8051978451136",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 156.75,
+          "total": 156.75
         }
       ]
     }
