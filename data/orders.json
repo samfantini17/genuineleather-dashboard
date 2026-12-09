@@ -1,20 +1,20 @@
 {
   "stats": {
-    "last_update": "2026-12-09T02:53:17.945924",
-    "total_orders": 304,
+    "last_update": "2026-12-09T16:20:46.237397",
+    "total_orders": 310,
     "orders_by_site": {
-      "IT": 245,
-      "FR": 37,
-      "ES": 15,
-      "AT": 6,
+      "IT": 247,
+      "FR": 38,
+      "ES": 17,
+      "AT": 7,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 32759.790000000005,
-      "FR": 2880.2000000000003,
-      "ES": 1189.35,
-      "AT": 349.05,
+      "IT": 32981.79000000001,
+      "FR": 2929.6000000000004,
+      "ES": 1337.3999999999999,
+      "AT": 389.05,
       "CH": 0,
       "BE": 32.0
     }
@@ -11429,6 +11429,222 @@
           "quantity": 1,
           "price": 41.0,
           "total": 41.0
+        }
+      ]
+    },
+    {
+      "id": 98175,
+      "number": "IT-98175",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-09T17:18:15",
+      "date_completed": "2026-12-09T17:45:37",
+      "total": 186.0,
+      "subtotal": 186.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "marco",
+        "last_name": "budelacci",
+        "email": "marcobu75@hotmail.com",
+        "city": "COSENZA",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93806,
+          "name": "Borsa a Mano Braccialini CARTOLINE Parigi - Multicolore",
+          "sku": "8052991268398",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 186.0,
+          "total": 186.0
+        }
+      ]
+    },
+    {
+      "id": 98172,
+      "number": "IT-98172",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-08T16:34:24",
+      "date_completed": "2026-12-09T10:06:49",
+      "total": 36.0,
+      "subtotal": 36.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Mirko",
+        "last_name": "Barletta",
+        "email": "barlettamirko30@gmail.com",
+        "city": "Lariano rm",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94493,
+          "name": "Portafoglio in pelle con zip perimetrale - Naturale",
+          "sku": "25205-C",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 36.0,
+          "total": 36.0
+        }
+      ]
+    },
+    {
+      "id": 97094,
+      "number": "FR-97094",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-08T13:53:28",
+      "date_completed": "2026-12-09T09:51:31",
+      "total": 49.4,
+      "subtotal": 52.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.6,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Marine",
+        "last_name": "Flandé",
+        "email": "marineflande@gmail.com",
+        "city": "Leognan",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93832,
+          "name": "Portefeuille homme en cuir avec fermeture à bouton - Noir",
+          "sku": "25202-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 49.4,
+          "total": 49.4
+        }
+      ]
+    },
+    {
+      "id": 95725,
+      "number": "ES-95725",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-05T13:19:04",
+      "date_completed": "2026-12-09T10:12:45",
+      "total": 113.05,
+      "subtotal": 119.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 5.95,
+      "payment_method": "bacs",
+      "payment_method_title": "Transferencia bancaria",
+      "customer": {
+        "id": 25,
+        "first_name": "Pablo",
+        "last_name": "Sánchez Pérez",
+        "email": "pablo90sanpe@gmail.com",
+        "city": "Armilla",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 2142,
+          "name": "Mochila de paseo de cuero auténtico VENEZIA – Marrón Oscuro",
+          "sku": "ZD-FP-PT-2",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 113.05,
+          "total": 113.05
+        }
+      ]
+    },
+    {
+      "id": 95730,
+      "number": "ES-95730",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-08T10:36:11",
+      "date_completed": "2026-12-09T09:49:03",
+      "total": 35.0,
+      "subtotal": 35.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Ana",
+        "last_name": "Herrero Calvo",
+        "email": "anaherrerocalvost@gmail.com",
+        "city": "Sevilla",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 86937,
+          "name": "Cartera de piel con clip sujetador de billetes - Natural",
+          "sku": "25210-C",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 35.0,
+          "total": 35.0
+        }
+      ]
+    },
+    {
+      "id": 97255,
+      "number": "AT-97255",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-08T19:26:11",
+      "date_completed": "2026-12-09T09:46:44",
+      "total": 40.0,
+      "subtotal": 40.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Katharina",
+        "last_name": "Holzer",
+        "email": "katharinaholzer23@gmail.com",
+        "city": "Untermallebarn",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 94486,
+          "name": "Geldbörse Herren Satelia aus Leder mit Druckknopf - Schwarz",
+          "sku": "25202-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 40.0,
+          "total": 40.0
         }
       ]
     }
