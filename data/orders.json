@@ -1,18 +1,18 @@
 {
   "stats": {
-    "last_update": "2026-12-10T06:23:40.669676",
-    "total_orders": 310,
+    "last_update": "2026-12-10T23:24:17.757782",
+    "total_orders": 314,
     "orders_by_site": {
-      "IT": 247,
-      "FR": 38,
+      "IT": 249,
+      "FR": 40,
       "ES": 17,
       "AT": 7,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 32981.79000000001,
-      "FR": 2929.6000000000004,
+      "IT": 33092.79000000001,
+      "FR": 3124.1000000000004,
       "ES": 1337.3999999999999,
       "AT": 389.05,
       "CH": 0,
@@ -11645,6 +11645,159 @@
           "quantity": 1,
           "price": 40.0,
           "total": 40.0
+        }
+      ]
+    },
+    {
+      "id": 98181,
+      "number": "IT-98181",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T17:15:46",
+      "date_completed": "2026-12-10T17:50:10",
+      "total": 69.0,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Virgil",
+        "last_name": "Manescu",
+        "email": "virgil.manescu58@gmail.com",
+        "city": "Caracal",
+        "country": "RO"
+      },
+      "items": [
+        {
+          "product_id": 94490,
+          "name": "Portafoglio uomo in pelle con chiusura a bottone - Testa di Moro",
+          "sku": "25202-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 40.0,
+          "total": 40.0
+        },
+        {
+          "product_id": 88770,
+          "name": "Portafoglio semplice in pelle - Testa di Moro",
+          "sku": "25203-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 29.0,
+          "total": 29.0
+        }
+      ]
+    },
+    {
+      "id": 98178,
+      "number": "IT-98178",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T11:14:47",
+      "date_completed": "2026-12-10T11:17:46",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Giuseppe",
+        "last_name": "Corda",
+        "email": "giuseppe.corda@icloud.com",
+        "city": "Orgosolo",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94535,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Testa di Moro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 97095,
+      "number": "FR-97095",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-09T19:03:45",
+      "date_completed": "2026-12-10T10:00:59",
+      "total": 64.0,
+      "subtotal": 64.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Paiements échelonnés",
+      "customer": {
+        "id": 31,
+        "first_name": "Laury-Ashley",
+        "last_name": "NADIR",
+        "email": "l.ashley972@gmail.com",
+        "city": "Woippy",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93832,
+          "name": "Portefeuille homme en cuir avec fermeture à bouton - Noir",
+          "sku": "25202-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 64.0,
+          "total": 64.0
+        }
+      ]
+    },
+    {
+      "id": 97098,
+      "number": "FR-97098",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T00:05:22",
+      "date_completed": "2026-12-10T09:59:32",
+      "total": 130.5,
+      "subtotal": 145.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 14.5,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "MARIE-LINE",
+        "last_name": "LESPIAUC",
+        "email": "marieline85@laposte.net",
+        "city": "LE BOUPERE",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 1927,
+          "name": "Sac Shopper en cuir DEMETRA – Naturel",
+          "sku": "BD-FNTN-DMTR-2",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 130.5,
+          "total": 130.5
         }
       ]
     }
