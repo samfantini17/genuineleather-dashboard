@@ -1,20 +1,20 @@
 {
   "stats": {
-    "last_update": "2026-12-10T23:24:17.757782",
-    "total_orders": 314,
+    "last_update": "2026-12-11T12:15:30.749963",
+    "total_orders": 322,
     "orders_by_site": {
-      "IT": 249,
-      "FR": 40,
-      "ES": 17,
-      "AT": 7,
+      "IT": 253,
+      "FR": 41,
+      "ES": 19,
+      "AT": 8,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 33092.79000000001,
-      "FR": 3124.1000000000004,
-      "ES": 1337.3999999999999,
-      "AT": 389.05,
+      "IT": 33766.39000000001,
+      "FR": 3249.1000000000004,
+      "ES": 1431.3,
+      "AT": 430.05,
       "CH": 0,
       "BE": 32.0
     }
@@ -11798,6 +11798,312 @@
           "quantity": 1,
           "price": 130.5,
           "total": 130.5
+        }
+      ]
+    },
+    {
+      "id": 98117,
+      "number": "IT-98117",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-11-30T11:59:08",
+      "date_completed": "2026-12-11T11:10:46",
+      "total": 322.0,
+      "subtotal": 310.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 72,
+        "first_name": "Antonina",
+        "last_name": "Sponica",
+        "email": "sponica.antonia@gmail.com",
+        "city": "SCHIO",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 2174,
+          "name": "Zaino in cuoio toscano naturale ANGELICO - Nero",
+          "sku": "ZB-FNTN-NGLC-2",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 168.0,
+          "total": 168.0
+        },
+        {
+          "product_id": 10974,
+          "name": "LARRY Borsello da uomo in pelle - Nero",
+          "sku": "8054383737031",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 120.0,
+          "total": 120.0
+        },
+        {
+          "product_id": 88452,
+          "name": "Portachiavi Cane in pelle - Nero",
+          "sku": "KEY-CANE-NER",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 22.0,
+          "total": 22.0
+        }
+      ]
+    },
+    {
+      "id": 98176,
+      "number": "IT-98176",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-09T22:29:52",
+      "date_completed": "2026-12-11T11:10:06",
+      "total": 167.4,
+      "subtotal": 186.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 18.6,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "Claudia",
+        "last_name": "Caraccia",
+        "email": "claudia.caraccia@yahoo.com",
+        "city": "",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93717,
+          "name": "Borsa a Mano Braccialini BETH STRASS Strass Neri Grande - Nero",
+          "sku": "8052991269449",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 167.4,
+          "total": 167.4
+        }
+      ]
+    },
+    {
+      "id": 98182,
+      "number": "IT-98182",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T18:39:32",
+      "date_completed": "2026-12-11T11:08:28",
+      "total": 69.0,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Maria Laura",
+        "last_name": "Arca",
+        "email": "marialaura.arca@libero.it",
+        "city": "Assemini",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 97400,
+          "name": "Portafoglio Braccialini BASIC Grande - Blu",
+          "sku": "8052991230180",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 69.0,
+          "total": 69.0
+        }
+      ]
+    },
+    {
+      "id": 98183,
+      "number": "IT-98183",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T21:46:34",
+      "date_completed": "2026-12-11T11:06:37",
+      "total": 115.2,
+      "subtotal": 128.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 12.8,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Federica",
+        "last_name": "Marin",
+        "email": "studio.raftom@gmail.com",
+        "city": "Pesaro",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 10967,
+          "name": "LARRY Borsello da uomo in pelle - Marrone",
+          "sku": "8054383737079",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 115.2,
+          "total": 115.2
+        }
+      ]
+    },
+    {
+      "id": 97103,
+      "number": "FR-97103",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-11T12:42:01",
+      "date_completed": "2026-12-11T12:50:15",
+      "total": 125.0,
+      "subtotal": 119.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Andrew",
+        "last_name": "Stephens",
+        "email": "andrewinfrance@yahoo.co.uk",
+        "city": "Nivillac",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 2134,
+          "name": "Sac à dos de promenade en véritable cuir VENEZIA – Rouge",
+          "sku": "ZD-FP-PT-1",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 119.0,
+          "total": 119.0
+        }
+      ]
+    },
+    {
+      "id": 95736,
+      "number": "ES-95736",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-11T13:30:38",
+      "date_completed": "2026-12-11T13:43:45",
+      "total": 39.9,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.1,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 27,
+        "first_name": "Ana",
+        "last_name": "Prieto Gonzalez",
+        "email": "anaprietoglz@gmail.com",
+        "city": "Ansbach",
+        "country": "DE"
+      },
+      "items": [
+        {
+          "product_id": 92651,
+          "name": "Cartera clásica de piel para hombre con monedero - Negro",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 39.9,
+          "total": 39.9
+        }
+      ]
+    },
+    {
+      "id": 95734,
+      "number": "ES-95734",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-10T19:16:26",
+      "date_completed": "2026-12-11T11:13:59",
+      "total": 54.0,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "nerea",
+        "last_name": "castrejon",
+        "email": "ramequin04.escualida@icloud.com",
+        "city": "Langa de Duero",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92651,
+          "name": "Cartera clásica de piel para hombre con monedero - Negro",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 54.0,
+          "total": 54.0
+        }
+      ]
+    },
+    {
+      "id": 97256,
+      "number": "AT-97256",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-09T12:23:33",
+      "date_completed": "2026-12-11T11:39:06",
+      "total": 41.0,
+      "subtotal": 41.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "bacs",
+      "payment_method_title": "Banküberweisung",
+      "customer": {
+        "id": 0,
+        "first_name": "Anna",
+        "last_name": "Musenbichler",
+        "email": "annamusenbichler@gmail.com",
+        "city": "Knittelfeld",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 88766,
+          "name": "Schlichte Geldbörse aus Leder - Schwarz",
+          "sku": "25203-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 41.0,
+          "total": 41.0
         }
       ]
     }
