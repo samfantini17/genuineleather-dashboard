@@ -1,20 +1,20 @@
 {
   "stats": {
-    "last_update": "2026-12-13T09:57:33.411330",
-    "total_orders": 325,
+    "last_update": "2026-12-14T01:45:55.352376",
+    "total_orders": 338,
     "orders_by_site": {
-      "IT": 256,
-      "FR": 41,
+      "IT": 264,
+      "FR": 43,
       "ES": 19,
-      "AT": 8,
+      "AT": 11,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 34150.79000000001,
-      "FR": 3249.1000000000004,
+      "IT": 34904.29000000001,
+      "FR": 3448.1000000000004,
       "ES": 1431.3,
-      "AT": 430.05,
+      "AT": 546.95,
       "CH": 0,
       "BE": 32.0
     }
@@ -12230,6 +12230,474 @@
           "quantity": 1,
           "price": 164.0,
           "total": 164.0
+        }
+      ]
+    },
+    {
+      "id": 98203,
+      "number": "IT-98203",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T14:28:06",
+      "date_completed": "2026-12-13T23:17:52",
+      "total": 158.0,
+      "subtotal": 158.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Sandra",
+        "last_name": "Meacci",
+        "email": "sandrameacci27@gmail.com",
+        "city": "Abbadia di Montepulciano",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93641,
+          "name": "Borsa a Mano Braccialini AMY PATCHWORK - Marrone",
+          "sku": "8052991268008",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 158.0,
+          "total": 158.0
+        }
+      ]
+    },
+    {
+      "id": 98200,
+      "number": "IT-98200",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T10:21:54",
+      "date_completed": "2026-12-13T23:15:30",
+      "total": 129.6,
+      "subtotal": 144.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 14.4,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 0,
+        "first_name": "Lucia",
+        "last_name": "Antonelli",
+        "email": "lucyantonelli93@gmail.com",
+        "city": "",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93615,
+          "name": "Zaino Braccialini AMY BIJOUX - Bordeaux",
+          "sku": "8052991269159",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 129.6,
+          "total": 129.6
+        }
+      ]
+    },
+    {
+      "id": 98205,
+      "number": "IT-98205",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T18:21:13",
+      "date_completed": "2026-12-13T23:13:29",
+      "total": 54.0,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Aisha",
+        "last_name": "Mussina",
+        "email": "mussinaaisha27@gmail.com",
+        "city": "Cassino",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94531,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Nero",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 54.0,
+          "total": 54.0
+        }
+      ]
+    },
+    {
+      "id": 98204,
+      "number": "IT-98204",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T16:22:19",
+      "date_completed": "2026-12-13T23:11:36",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Mauro",
+        "last_name": "Giuliese c/o Velasca",
+        "email": "maurogiuliese@protonmail.com",
+        "city": "Milano",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94523,
+          "name": "Portafoglio verticale in pelle con chiusura a bottone - Testa di Moro",
+          "sku": "25209-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 98199,
+      "number": "IT-98199",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-12T15:54:05",
+      "date_completed": "2026-12-13T13:07:26",
+      "total": 135.9,
+      "subtotal": 151.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 15.1,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "Paga in 3 rate",
+      "customer": {
+        "id": 80,
+        "first_name": "Daniela",
+        "last_name": "Parco",
+        "email": "daniela.parco.16@gmail.com",
+        "city": "Catania",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93887,
+          "name": "Borsa a Mano Braccialini ROCK Piccola - Nero",
+          "sku": "8052991268756",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 135.9,
+          "total": 135.9
+        }
+      ]
+    },
+    {
+      "id": 98197,
+      "number": "IT-98197",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-12T12:04:37",
+      "date_completed": "2026-12-13T13:06:18",
+      "total": 151.0,
+      "subtotal": 151.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Gianluca",
+        "last_name": "Sportolaro",
+        "email": "gianj2004g@libero.it",
+        "city": "",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93767,
+          "name": "Borsa a Mano Braccialini BETH SUEDE Piccola - Azzurro",
+          "sku": "8052991268268",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 151.0,
+          "total": 151.0
+        }
+      ]
+    },
+    {
+      "id": 98202,
+      "number": "IT-98202",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T12:08:31",
+      "date_completed": "2026-12-13T13:04:22",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "serena",
+        "last_name": "meraviglia",
+        "email": "seremera11@gmail.com",
+        "city": "Milano",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94535,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Testa di Moro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 98201,
+      "number": "IT-98201",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T11:50:42",
+      "date_completed": "2026-12-13T13:02:45",
+      "total": 41.0,
+      "subtotal": 41.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Marica Consuelo",
+        "last_name": "Isolatto",
+        "email": "maricaconsuelo02@gmail.com",
+        "city": "Trofarello",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 88766,
+          "name": "Portafoglio semplice in pelle - Nero",
+          "sku": "25203-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 41.0,
+          "total": 41.0
+        }
+      ]
+    },
+    {
+      "id": 97112,
+      "number": "FR-97112",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T21:46:37",
+      "date_completed": "2026-12-13T23:09:20",
+      "total": 158.0,
+      "subtotal": 158.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Rémi",
+        "last_name": "BASCOU",
+        "email": "remi_bascou@hotmail.com",
+        "city": "Marseille",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 10229,
+          "name": "ELIOT Beauty case en cuir – Naturel",
+          "sku": "8056147612134",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 158.0,
+          "total": 158.0
+        }
+      ]
+    },
+    {
+      "id": 97111,
+      "number": "FR-97111",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T02:44:10",
+      "date_completed": "2026-12-13T12:59:17",
+      "total": 41.0,
+      "subtotal": 41.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Ayla",
+        "last_name": "Hernandez",
+        "email": "aylahernandezduq205@gmail.com",
+        "city": "Saint Urbain",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 88191,
+          "name": "Portefeuille simple en cuir - Noir",
+          "sku": "25203-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 41.0,
+          "total": 41.0
+        }
+      ]
+    },
+    {
+      "id": 97271,
+      "number": "AT-97271",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T21:36:47",
+      "date_completed": "2026-12-13T23:06:46",
+      "total": 41.0,
+      "subtotal": 41.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Janine",
+        "last_name": "Sailer",
+        "email": "janine.sailer@gmx.net",
+        "city": "",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 88762,
+          "name": "Einfache Geldbörse aus Leder - Natur",
+          "sku": "25203-C",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 41.0,
+          "total": 41.0
+        }
+      ]
+    },
+    {
+      "id": 97270,
+      "number": "AT-97270",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T18:36:08",
+      "date_completed": "2026-12-13T23:04:50",
+      "total": 40.0,
+      "subtotal": 40.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredit- oder Debitkarte",
+      "customer": {
+        "id": 0,
+        "first_name": "sara",
+        "last_name": "gomez",
+        "email": "sara.gomez@gmx.at",
+        "city": "wien",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 94486,
+          "name": "Geldbörse Herren Satelia aus Leder mit Druckknopf - Schwarz",
+          "sku": "25202-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 40.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
+      "id": 97269,
+      "number": "AT-97269",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-12T12:04:18",
+      "date_completed": "2026-12-13T12:55:45",
+      "total": 35.9,
+      "subtotal": 35.9,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredit- oder Debitkarte",
+      "customer": {
+        "id": 0,
+        "first_name": "Kathrin",
+        "last_name": "Wollak",
+        "email": "kwollak@yahoo.com",
+        "city": "St. Veit an der Gölsen",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 758,
+          "name": "Geldbörse ZURIGO - Schwarz",
+          "sku": "GL-09-1",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 35.9,
+          "total": 35.9
         }
       ]
     }
