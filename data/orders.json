@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-14T01:45:55.352376",
-    "total_orders": 338,
+    "last_update": "2026-12-14T17:11:54.172120",
+    "total_orders": 342,
     "orders_by_site": {
-      "IT": 264,
-      "FR": 43,
-      "ES": 19,
+      "IT": 266,
+      "FR": 44,
+      "ES": 20,
       "AT": 11,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 34904.29000000001,
-      "FR": 3448.1000000000004,
-      "ES": 1431.3,
+      "IT": 35072.39000000001,
+      "FR": 3481.3500000000004,
+      "ES": 1515.3,
       "AT": 546.95,
       "CH": 0,
       "BE": 32.0
@@ -12698,6 +12698,168 @@
           "quantity": 1,
           "price": 35.9,
           "total": 35.9
+        }
+      ]
+    },
+    {
+      "id": 98209,
+      "number": "IT-98209",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T15:07:51",
+      "date_completed": "2026-12-14T15:16:03",
+      "total": 34.0,
+      "subtotal": 34.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Chiara",
+        "last_name": "Burroni",
+        "email": "clarimenta1996@gmail.com",
+        "city": "Grosseto",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 86895,
+          "name": "Porta Carte semplice in pelle - Rosso",
+          "sku": "6232/GD-05",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 34.0,
+          "total": 34.0
+        }
+      ]
+    },
+    {
+      "id": 98208,
+      "number": "IT-98208",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T13:54:32",
+      "date_completed": "2026-12-14T14:16:57",
+      "total": 134.1,
+      "subtotal": 149.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 14.9,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Fabio",
+        "last_name": "Vitali",
+        "email": "fabio93_7@hotmail.it",
+        "city": "Seregno",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 2242,
+          "name": "Zaino in pelle con doppia fibbia FIORENTINO - Nero",
+          "sku": "ZD-VTTR-2FBB-2",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 134.1,
+          "total": 134.1
+        }
+      ]
+    },
+    {
+      "id": 97113,
+      "number": "FR-97113",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T12:09:43",
+      "date_completed": "2026-12-14T12:16:30",
+      "total": 33.25,
+      "subtotal": 35.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 1.75,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Flavie",
+        "last_name": "Fourage",
+        "email": "flaviefourage@gmail.com",
+        "city": "Nort-sur-Erdre",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 88173,
+          "name": "Porte-passeport en cuir véritable - Noir",
+          "sku": "PP6764E1",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 33.25,
+          "total": 33.25
+        }
+      ]
+    },
+    {
+      "id": 95744,
+      "number": "ES-95744",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T13:18:27",
+      "date_completed": "2026-12-14T13:40:00",
+      "total": 84.0,
+      "subtotal": 84.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Júlia",
+        "last_name": "Albó",
+        "email": "juliaalbo99@gmail.com",
+        "city": "Arbúcies",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92655,
+          "name": "Cartera clásica de piel para hombre con monedero - Marrón Oscuro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        },
+        {
+          "product_id": 92651,
+          "name": "Cartera clásica de piel para hombre con monedero - Negro",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        },
+        {
+          "product_id": 95742,
+          "name": "Cartera unisex de piel auténtica Fantini Pelletteria SAN MINIATO - Marrón",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
         }
       ]
     }
