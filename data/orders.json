@@ -1,20 +1,20 @@
 {
   "stats": {
-    "last_update": "2026-12-16T06:45:55.396612",
-    "total_orders": 345,
+    "last_update": "2026-12-16T17:53:20.035785",
+    "total_orders": 352,
     "orders_by_site": {
-      "IT": 269,
-      "FR": 44,
-      "ES": 20,
-      "AT": 11,
+      "IT": 271,
+      "FR": 47,
+      "ES": 21,
+      "AT": 12,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 35492.09000000001,
-      "FR": 3481.3500000000004,
-      "ES": 1515.3,
-      "AT": 546.95,
+      "IT": 35774.09000000001,
+      "FR": 3675.3500000000004,
+      "ES": 1545.3,
+      "AT": 661.95,
       "CH": 0,
       "BE": 32.0
     }
@@ -12968,6 +12968,258 @@
           "quantity": 1,
           "price": 235.8,
           "total": 235.8
+        }
+      ]
+    },
+    {
+      "id": 98215,
+      "number": "IT-98215",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T09:54:03",
+      "date_completed": "2026-12-16T10:09:19",
+      "total": 89.0,
+      "subtotal": 89.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Maria Chiara",
+        "last_name": "Cauzzi",
+        "email": "mariachiara.cauzzi.mcc@gmail.com",
+        "city": "Castegnero Nanto",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 1895,
+          "name": "Borsa in cuoio toscano TOLFA - Verde",
+          "sku": "BF-FP-306-3",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 89.0,
+          "total": 89.0
+        }
+      ]
+    },
+    {
+      "id": 98212,
+      "number": "IT-98212",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-15T13:31:29",
+      "date_completed": "2026-12-16T10:06:38",
+      "total": 193.0,
+      "subtotal": 193.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Noemi",
+        "last_name": "Lauretta",
+        "email": "noemi.lauretta8@gmail.com",
+        "city": "Rimini",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93685,
+          "name": "Borsa a Mano Braccialini BETH LT ALLFRIEND Grande - Nero",
+          "sku": "8052991268992",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 193.0,
+          "total": 193.0
+        }
+      ]
+    },
+    {
+      "id": 97115,
+      "number": "FR-97115",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-15T21:38:05",
+      "date_completed": "2026-12-16T10:03:08",
+      "total": 47.0,
+      "subtotal": 47.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 32,
+        "first_name": "Camille",
+        "last_name": "CESAR",
+        "email": "camille-c@sfr.fr",
+        "city": "TAVACO",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 88217,
+          "name": "Portefeuille vertical simple en cuir - Noir",
+          "sku": "25208-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 47.0,
+          "total": 47.0
+        }
+      ]
+    },
+    {
+      "id": 97116,
+      "number": "FR-97116",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-15T22:37:15",
+      "date_completed": "2026-12-16T09:58:04",
+      "total": 74.0,
+      "subtotal": 74.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 33,
+        "first_name": "karine",
+        "last_name": "chiron",
+        "email": "karinechiron@free.fr",
+        "city": "Mérignac",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 87252,
+          "name": "Portefeuille en cuir artisanal - Marron",
+          "sku": "1857/GD-02",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 74.0,
+          "total": 74.0
+        }
+      ]
+    },
+    {
+      "id": 97117,
+      "number": "FR-97117",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-15T22:56:57",
+      "date_completed": "2026-12-16T09:52:55",
+      "total": 73.0,
+      "subtotal": 73.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Paiements échelonnés",
+      "customer": {
+        "id": 0,
+        "first_name": "Anne-Sophie",
+        "last_name": "Sommerlad",
+        "email": "as_sommerlad@hotmail.com",
+        "city": "L'île d'Yeu",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 82967,
+          "name": "Portefeuille homme exclusif en cuir 3 volets Petit – Marron",
+          "sku": "8053830521940",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 73.0,
+          "total": 73.0
+        }
+      ]
+    },
+    {
+      "id": 95780,
+      "number": "ES-95780",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T12:53:11",
+      "date_completed": "2026-12-16T13:10:48",
+      "total": 30.0,
+      "subtotal": 30.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Laia",
+        "last_name": "Toses",
+        "email": "laiatoses@hotmail.es",
+        "city": "Cardona",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 86609,
+          "name": "Llavero Elefante de piel - Negro",
+          "sku": "KEY-ELEF-NER",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 30.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
+      "id": 97273,
+      "number": "AT-97273",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T15:45:09",
+      "date_completed": "2026-12-16T10:05:14",
+      "total": 115.0,
+      "subtotal": 109.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "bacs",
+      "payment_method_title": "Banküberweisung",
+      "customer": {
+        "id": 0,
+        "first_name": "Alexander",
+        "last_name": "Golltz",
+        "email": "alexander.goltz@gmx.de",
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "items": [
+        {
+          "product_id": 85188,
+          "name": "Geldbörse IT LEAF Rechteckig - Mehrfarbig",
+          "sku": "8051978509028",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 109.0,
+          "total": 109.0
         }
       ]
     }
