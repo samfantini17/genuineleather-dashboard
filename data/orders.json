@@ -1,9 +1,9 @@
 {
   "stats": {
-    "last_update": "2026-12-15T13:26:45.979260",
-    "total_orders": 342,
+    "last_update": "2026-12-16T06:45:55.396612",
+    "total_orders": 345,
     "orders_by_site": {
-      "IT": 266,
+      "IT": 269,
       "FR": 44,
       "ES": 20,
       "AT": 11,
@@ -11,7 +11,7 @@
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 35072.39000000001,
+      "IT": 35492.09000000001,
       "FR": 3481.3500000000004,
       "ES": 1515.3,
       "AT": 546.95,
@@ -12860,6 +12860,114 @@
           "quantity": 1,
           "price": 0.0,
           "total": 0.0
+        }
+      ]
+    },
+    {
+      "id": 98211,
+      "number": "IT-98211",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T23:52:06",
+      "date_completed": "2026-12-15T09:59:25",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Anna",
+        "last_name": "Cola",
+        "email": "annacola58@gmail.com",
+        "city": "Cavriago",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94519,
+          "name": "Portafoglio verticale in pelle con chiusura a bottone - Nero",
+          "sku": "25209-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 98210,
+      "number": "IT-98210",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-14T16:35:14",
+      "date_completed": "2026-12-15T09:57:30",
+      "total": 135.9,
+      "subtotal": 151.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 15.1,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "JOSIPA",
+        "last_name": "ŠARIĆ",
+        "email": "jsaric279@gmail.com",
+        "city": "Split",
+        "country": "HR"
+      },
+      "items": [
+        {
+          "product_id": 93887,
+          "name": "Borsa a Mano Braccialini ROCK Piccola - Nero",
+          "sku": "8052991268756",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 135.9,
+          "total": 135.9
+        }
+      ]
+    },
+    {
+      "id": 98207,
+      "number": "IT-98207",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T22:46:44",
+      "date_completed": "2026-12-15T09:55:51",
+      "total": 241.8,
+      "subtotal": 262.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 26.2,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Pagamenti a rate",
+      "customer": {
+        "id": 0,
+        "first_name": "Cristiano",
+        "last_name": "Gambelli",
+        "email": "cristianogambelli@gmail.com",
+        "city": "Ancona",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94197,
+          "name": "Borsa a Mano IT MAELLE - Orzo",
+          "sku": "8051978518709",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 235.8,
+          "total": 235.8
         }
       ]
     }
