@@ -1,9 +1,9 @@
 {
   "stats": {
-    "last_update": "2026-12-17T12:49:03.304165",
-    "total_orders": 357,
+    "last_update": "2026-12-17T18:18:01.117514",
+    "total_orders": 360,
     "orders_by_site": {
-      "IT": 274,
+      "IT": 277,
       "FR": 47,
       "ES": 22,
       "AT": 13,
@@ -11,7 +11,7 @@
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 36281.29000000001,
+      "IT": 36499.29000000001,
       "FR": 3675.3500000000004,
       "ES": 1577.3,
       "AT": 697.85,
@@ -13400,6 +13400,114 @@
           "quantity": 1,
           "price": 35.9,
           "total": 35.9
+        }
+      ]
+    },
+    {
+      "id": 98262,
+      "number": "IT-98262",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T16:16:11",
+      "date_completed": "2026-12-17T17:01:42",
+      "total": 69.0,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Ilaria",
+        "last_name": "Pozzato",
+        "email": "pozzato.ilaria@libero.it",
+        "city": "Rovigo",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 87427,
+          "name": "Portafoglio in cuoio con bottone - Nero",
+          "sku": "6142/GD-03",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 69.0,
+          "total": 69.0
+        }
+      ]
+    },
+    {
+      "id": 98263,
+      "number": "IT-98263",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T16:45:15",
+      "date_completed": "2026-12-17T17:01:22",
+      "total": 89.0,
+      "subtotal": 89.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Sebastiano",
+        "last_name": "Zagatti",
+        "email": "sebastiano.zagatti@gmail.com",
+        "city": "Trieste",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 1895,
+          "name": "Borsa in cuoio toscano TOLFA - Verde",
+          "sku": "BF-FP-306-3",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 89.0,
+          "total": 89.0
+        }
+      ]
+    },
+    {
+      "id": 98261,
+      "number": "IT-98261",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T15:36:02",
+      "date_completed": "2026-12-17T16:08:13",
+      "total": 60.0,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "GIADA",
+        "last_name": "BELLINI",
+        "email": "jademeow93@gmail.com",
+        "city": "CONCOREZZO",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94531,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Nero",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 54.0,
+          "total": 54.0
         }
       ]
     }
