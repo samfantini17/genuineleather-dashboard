@@ -1,20 +1,20 @@
 {
   "stats": {
-    "last_update": "2026-12-17T05:38:14.346752",
-    "total_orders": 352,
+    "last_update": "2026-12-17T12:49:03.304165",
+    "total_orders": 357,
     "orders_by_site": {
-      "IT": 271,
+      "IT": 274,
       "FR": 47,
-      "ES": 21,
-      "AT": 12,
+      "ES": 22,
+      "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 35774.09000000001,
+      "IT": 36281.29000000001,
       "FR": 3675.3500000000004,
-      "ES": 1545.3,
-      "AT": 661.95,
+      "ES": 1577.3,
+      "AT": 697.85,
       "CH": 0,
       "BE": 32.0
     }
@@ -13220,6 +13220,186 @@
           "quantity": 1,
           "price": 109.0,
           "total": 109.0
+        }
+      ]
+    },
+    {
+      "id": 98253,
+      "number": "IT-98253",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T15:40:22",
+      "date_completed": "2026-12-17T10:37:14",
+      "total": 193.0,
+      "subtotal": 193.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "SILVIA",
+        "last_name": "BADIALI",
+        "email": "ufficio@albertiangelo.it",
+        "city": "CASTEL SAN PIETRO TERME",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94261,
+          "name": "Borsa a Mano DAHLIA - Multicolore",
+          "sku": "8051978519003",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 193.0,
+          "total": 193.0
+        }
+      ]
+    },
+    {
+      "id": 98214,
+      "number": "IT-98214",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T06:51:17",
+      "date_completed": "2026-12-17T10:33:58",
+      "total": 142.2,
+      "subtotal": 158.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 15.8,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Pagamenti a rate",
+      "customer": {
+        "id": 83,
+        "first_name": "Luisa",
+        "last_name": "Attanasio",
+        "email": "attanasioluisa@libero.it",
+        "city": "Cava de Tirreni",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93588,
+          "name": "Borsa a Mano Braccialini AMY BIJOUX Grande - Bordeaux",
+          "sku": "8052991269135",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 142.2,
+          "total": 142.2
+        }
+      ]
+    },
+    {
+      "id": 98213,
+      "number": "IT-98213",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T00:17:47",
+      "date_completed": "2026-12-17T10:31:33",
+      "total": 172.0,
+      "subtotal": 172.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 81,
+        "first_name": "DOMENICO",
+        "last_name": "MADIO",
+        "email": "domadio@libero.it",
+        "city": "Noicattaro",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93812,
+          "name": "Bauletto Braccialini CARTOLINE - Multicolore",
+          "sku": "8052991268404",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 172.0,
+          "total": 172.0
+        }
+      ]
+    },
+    {
+      "id": 95782,
+      "number": "ES-95782",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T05:59:49",
+      "date_completed": "2026-12-17T10:26:33",
+      "total": 32.0,
+      "subtotal": 32.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 29,
+        "first_name": "Lucian",
+        "last_name": "Badaluta",
+        "email": "jeztlyperez@gmail.com",
+        "city": "Barakaldo",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 4039,
+          "name": "Cartera mujer con botón MARIA – Rojo",
+          "sku": "PD15D4",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 32.0,
+          "total": 32.0
+        }
+      ]
+    },
+    {
+      "id": 97311,
+      "number": "AT-97311",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T00:16:46",
+      "date_completed": "2026-12-17T10:13:18",
+      "total": 35.9,
+      "subtotal": 35.9,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredit- oder Debitkarte",
+      "customer": {
+        "id": 55,
+        "first_name": "Mariami",
+        "last_name": "Meshvelashvili",
+        "email": "mariami.mesh08@gmail.com",
+        "city": "Graz",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 759,
+          "name": "Geldbörse ZURIGO - Braun",
+          "sku": "GL-09-2",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 35.9,
+          "total": 35.9
         }
       ]
     }
