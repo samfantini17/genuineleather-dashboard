@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-18T14:56:26.627295",
-    "total_orders": 364,
+    "last_update": "2026-12-18T19:39:10.779030",
+    "total_orders": 367,
     "orders_by_site": {
-      "IT": 279,
-      "FR": 48,
-      "ES": 23,
+      "IT": 280,
+      "FR": 49,
+      "ES": 24,
       "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 36907.19000000001,
-      "FR": 3722.3500000000004,
-      "ES": 1613.2,
+      "IT": 36949.19000000001,
+      "FR": 3784.3500000000004,
+      "ES": 1734.7,
       "AT": 697.85,
       "CH": 0,
       "BE": 32.0
@@ -13652,6 +13652,114 @@
           "quantity": 1,
           "price": 47.0,
           "total": 47.0
+        }
+      ]
+    },
+    {
+      "id": 98267,
+      "number": "IT-98267",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T18:04:28",
+      "date_completed": "2026-12-18T20:22:47",
+      "total": 42.0,
+      "subtotal": 42.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Massimo",
+        "last_name": "Pischedda",
+        "email": "massimopischedda94@gmail.com",
+        "city": "Oristano",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94531,
+          "name": "Portafoglio uomo classico in pelle con portamonete - Nero",
+          "sku": "25212-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 42.0,
+          "total": 42.0
+        }
+      ]
+    },
+    {
+      "id": 97157,
+      "number": "FR-97157",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T19:37:36",
+      "date_completed": "2026-12-18T20:20:00",
+      "total": 62.0,
+      "subtotal": 62.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Amélie",
+        "last_name": "Guillot",
+        "email": "amelie.guillot@free.fr",
+        "city": "Marcq en Baroeul",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 87089,
+          "name": "Porte-cartes magnétique en cuir - Marron",
+          "sku": "6331/GD-02",
+          "brand": "Giudi",
+          "quantity": 1,
+          "price": 62.0,
+          "total": 62.0
+        }
+      ]
+    },
+    {
+      "id": 95785,
+      "number": "ES-95785",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T19:54:54",
+      "date_completed": "2026-12-18T20:16:47",
+      "total": 121.5,
+      "subtotal": 135.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 13.5,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 30,
+        "first_name": "Sergi",
+        "last_name": "Torres Nevado",
+        "email": "sergi.tornev@gmail.com",
+        "city": "Badalona",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 4001,
+          "name": "Mochila de cuero martillada AMELIE – Negro",
+          "sku": "ZD003081D1",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 121.5,
+          "total": 121.5
         }
       ]
     }
