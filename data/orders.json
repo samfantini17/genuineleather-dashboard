@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-18T01:41:12.645484",
-    "total_orders": 360,
+    "last_update": "2026-12-18T08:00:07.834861",
+    "total_orders": 363,
     "orders_by_site": {
-      "IT": 277,
+      "IT": 279,
       "FR": 47,
-      "ES": 22,
+      "ES": 23,
       "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 36499.29000000001,
+      "IT": 36907.19000000001,
       "FR": 3675.3500000000004,
-      "ES": 1577.3,
+      "ES": 1613.2,
       "AT": 697.85,
       "CH": 0,
       "BE": 32.0
@@ -13508,6 +13508,114 @@
           "quantity": 1,
           "price": 54.0,
           "total": 54.0
+        }
+      ]
+    },
+    {
+      "id": 98265,
+      "number": "IT-98265",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T01:45:23",
+      "date_completed": "2026-12-18T09:38:19",
+      "total": 180.9,
+      "subtotal": 201.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 20.1,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "beatrice",
+        "last_name": "TRAPLETTI",
+        "email": "federica.azzali25@gmail.com",
+        "city": "Suisio",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 11076,
+          "name": "TL MESSENGER Borsa a tracolla 2 scomparti - Testa di Moro",
+          "sku": "8053830524064",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 180.9,
+          "total": 180.9
+        }
+      ]
+    },
+    {
+      "id": 98260,
+      "number": "IT-98260",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T09:12:58",
+      "date_completed": "2026-12-18T09:32:58",
+      "total": 227.0,
+      "subtotal": 227.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Angela",
+        "last_name": "Mirone",
+        "email": "vadalaemilio@hotmail.com",
+        "city": "Santa maria di licodia",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94252,
+          "name": "Borsa a Mano LYSANDRA - Castagna",
+          "sku": "8051978518969",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 227.0,
+          "total": 227.0
+        }
+      ]
+    },
+    {
+      "id": 95783,
+      "number": "ES-95783",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T00:40:56",
+      "date_completed": "2026-12-18T09:31:07",
+      "total": 35.9,
+      "subtotal": 35.9,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Andrea",
+        "last_name": "Viruez",
+        "email": "andreaviruez26@gmail.com",
+        "city": "Barcelona",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 758,
+          "name": "Cartera ZURIGO",
+          "sku": "GL-09-1",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 35.9,
+          "total": 35.9
         }
       ]
     }
