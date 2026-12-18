@@ -1,10 +1,10 @@
 {
   "stats": {
-    "last_update": "2026-12-18T08:00:07.834861",
-    "total_orders": 363,
+    "last_update": "2026-12-18T14:56:26.627295",
+    "total_orders": 364,
     "orders_by_site": {
       "IT": 279,
-      "FR": 47,
+      "FR": 48,
       "ES": 23,
       "AT": 13,
       "CH": 0,
@@ -12,7 +12,7 @@
     },
     "revenue_by_site": {
       "IT": 36907.19000000001,
-      "FR": 3675.3500000000004,
+      "FR": 3722.3500000000004,
       "ES": 1613.2,
       "AT": 697.85,
       "CH": 0,
@@ -13616,6 +13616,42 @@
           "quantity": 1,
           "price": 35.9,
           "total": 35.9
+        }
+      ]
+    },
+    {
+      "id": 97154,
+      "number": "FR-97154",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-18T16:32:23",
+      "date_completed": "2026-12-18T16:36:49",
+      "total": 47.0,
+      "subtotal": 47.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Alicia",
+        "last_name": "Daydou Merola",
+        "email": "alicia.daydou@gmail.com",
+        "city": "Champs sur Marne",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 96596,
+          "name": "Agenda hebdomadaire 2027 en cuir avec bloc-notes amovible - Noir",
+          "sku": "8056977633491",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 47.0,
+          "total": 47.0
         }
       ]
     }
