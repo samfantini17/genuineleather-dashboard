@@ -1,18 +1,18 @@
 {
   "stats": {
-    "last_update": "2026-12-19T10:37:17.294040",
-    "total_orders": 367,
+    "last_update": "2026-12-19T15:47:41.143811",
+    "total_orders": 370,
     "orders_by_site": {
-      "IT": 280,
-      "FR": 49,
+      "IT": 282,
+      "FR": 50,
       "ES": 24,
       "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 36949.19000000001,
-      "FR": 3784.3500000000004,
+      "IT": 37179.19000000001,
+      "FR": 3882.4500000000003,
       "ES": 1734.7,
       "AT": 697.85,
       "CH": 0,
@@ -13760,6 +13760,123 @@
           "quantity": 1,
           "price": 121.5,
           "total": 121.5
+        }
+      ]
+    },
+    {
+      "id": 98268,
+      "number": "IT-98268",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-19T11:23:22",
+      "date_completed": "2026-12-19T15:17:18",
+      "total": 58.0,
+      "subtotal": 58.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 86,
+        "first_name": "Anna Elisa",
+        "last_name": "Bellavia",
+        "email": "bellavia.elisa@gmail.com",
+        "city": "Campofelice di Roccella",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 86482,
+          "name": "Porta Monete a Tacco Tallerio Nero",
+          "sku": "PM-TLLR-5",
+          "brand": "Fantini Pelletteria",
+          "quantity": 2,
+          "price": 29.0,
+          "total": 58.0
+        },
+        {
+          "product_id": 98188,
+          "name": "Portafoglio unisex in vera pelle Fantini Pelletteria SAN MINIATO - Marrone",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    {
+      "id": 98264,
+      "number": "IT-98264",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-17T22:47:44",
+      "date_completed": "2026-12-19T15:15:03",
+      "total": 172.0,
+      "subtotal": 172.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 85,
+        "first_name": "Viktoriia",
+        "last_name": "Ivanova",
+        "email": "ivika0590@gmail.com",
+        "city": "Loreto Aprutino",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93800,
+          "name": "Borsa a Mano Braccialini CARTOLINE Firenze - Multicolore",
+          "sku": "8052991268381",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 172.0,
+          "total": 172.0
+        }
+      ]
+    },
+    {
+      "id": 97158,
+      "number": "FR-97158",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-19T12:16:39",
+      "date_completed": "2026-12-19T15:19:45",
+      "total": 98.1,
+      "subtotal": 109.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 10.9,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Yann",
+        "last_name": "D'amato",
+        "email": "damatoyann@gmail.com",
+        "city": "Grasse",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 96729,
+          "name": "Paris Petit sac à dos femme en cuir - Bleu foncé",
+          "sku": "8056977634658",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 98.1,
+          "total": 98.1
         }
       ]
     }
