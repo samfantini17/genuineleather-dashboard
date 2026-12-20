@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-20T07:53:16.419251",
-    "total_orders": 370,
+    "last_update": "2026-12-20T14:19:02.480697",
+    "total_orders": 375,
     "orders_by_site": {
-      "IT": 282,
-      "FR": 50,
-      "ES": 24,
+      "IT": 284,
+      "FR": 51,
+      "ES": 26,
       "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 37179.19000000001,
-      "FR": 3882.4500000000003,
-      "ES": 1734.7,
+      "IT": 37410.54000000001,
+      "FR": 3922.4500000000003,
+      "ES": 2469.0,
       "AT": 697.85,
       "CH": 0,
       "BE": 32.0
@@ -13877,6 +13877,186 @@
           "quantity": 1,
           "price": 98.1,
           "total": 98.1
+        }
+      ]
+    },
+    {
+      "id": 98269,
+      "number": "IT-98269",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-19T13:25:14",
+      "date_completed": "2026-12-20T10:22:06",
+      "total": 183.35,
+      "subtotal": 193.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 9.65,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Francesca",
+        "last_name": "Sciacca Brischetto",
+        "email": "avv.francescasciacca@gmail.com",
+        "city": "Catania",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 94293,
+          "name": "Borsa a Sacca NERIS - Champagne",
+          "sku": "8051978520641",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 183.35,
+          "total": 183.35
+        }
+      ]
+    },
+    {
+      "id": 98270,
+      "number": "IT-98270",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-19T17:16:36",
+      "date_completed": "2026-12-20T10:18:59",
+      "total": 48.0,
+      "subtotal": 48.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 87,
+        "first_name": "Nicolò",
+        "last_name": "Lapusteanu",
+        "email": "nicolo.lapusteanu@gmail.com",
+        "city": "Torrebelvicino",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 98246,
+          "name": "Portafoglio donna grande in pelle con zip - Nero",
+          "sku": "25016-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 48.0,
+          "total": 48.0
+        }
+      ]
+    },
+    {
+      "id": 97159,
+      "number": "FR-97159",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-20T00:22:39",
+      "date_completed": "2026-12-20T10:17:14",
+      "total": 40.0,
+      "subtotal": 40.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Clémentine",
+        "last_name": "Ferreira",
+        "email": "clementine.ferreira27@gmail.com",
+        "city": "Figeac",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93832,
+          "name": "Portefeuille homme en cuir avec fermeture à bouton - Noir",
+          "sku": "25202-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 40.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
+      "id": 95789,
+      "number": "ES-95789",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-20T11:58:12",
+      "date_completed": "2026-12-20T12:09:42",
+      "total": 51.3,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.7,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Tarjeta de crédito o débito",
+      "customer": {
+        "id": 0,
+        "first_name": "Martina",
+        "last_name": "Alvarez",
+        "email": "martinaalvarezrodriguez2001@gmail.com",
+        "city": "Madrid",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92655,
+          "name": "Cartera clásica de piel para hombre con monedero - Marrón Oscuro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 51.3,
+          "total": 51.3
+        }
+      ]
+    },
+    {
+      "id": 95788,
+      "number": "ES-95788",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-20T09:49:03",
+      "date_completed": "2026-12-20T10:15:38",
+      "total": 683.0,
+      "subtotal": 683.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "alma_pnx_gateway",
+      "payment_method_title": "Pagos a plazos",
+      "customer": {
+        "id": 0,
+        "first_name": "Eva",
+        "last_name": "Portoles ferre",
+        "email": "evaportoles@telefonica.net",
+        "city": "Sitges",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 8896,
+          "name": "PAPEETE Portabitos de cuero con bolsillo delantero – Marrón",
+          "sku": "8054383731831",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 683.0,
+          "total": 683.0
         }
       ]
     }
