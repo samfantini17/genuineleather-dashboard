@@ -1,10 +1,10 @@
 {
   "stats": {
-    "last_update": "2026-12-21T01:30:55.792570",
-    "total_orders": 375,
+    "last_update": "2026-12-21T08:43:08.388812",
+    "total_orders": 376,
     "orders_by_site": {
       "IT": 284,
-      "FR": 51,
+      "FR": 52,
       "ES": 26,
       "AT": 13,
       "CH": 0,
@@ -12,7 +12,7 @@
     },
     "revenue_by_site": {
       "IT": 37410.54000000001,
-      "FR": 3922.4500000000003,
+      "FR": 4028.4500000000003,
       "ES": 2469.0,
       "AT": 697.85,
       "CH": 0,
@@ -14057,6 +14057,69 @@
           "quantity": 1,
           "price": 683.0,
           "total": 683.0
+        }
+      ]
+    },
+    {
+      "id": 97160,
+      "number": "FR-97160",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-21T08:49:57",
+      "date_completed": "2026-12-21T09:36:39",
+      "total": 106.0,
+      "subtotal": 106.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 34,
+        "first_name": "Philippe",
+        "last_name": "Lhomme",
+        "email": "sas-asts@orange.fr",
+        "city": "LEVIER",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93857,
+          "name": "Petit portefeuille en cuir avec porte-monnaie extérieur - Marron foncé",
+          "sku": "25206-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 28.0,
+          "total": 28.0
+        },
+        {
+          "product_id": 93853,
+          "name": "Petit portefeuille en cuir avec porte-monnaie extérieur - Noir",
+          "sku": "25206-N",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 28.0,
+          "total": 28.0
+        },
+        {
+          "product_id": 97109,
+          "name": "Portefeuille unisexe en cuir véritable Fantini Pelletteria SAN MINIATO - Marron",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
+        },
+        {
+          "product_id": 97109,
+          "name": "Portefeuille unisexe en cuir véritable Fantini Pelletteria SAN MINIATO - Marron",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 50.0,
+          "total": 50.0
         }
       ]
     }
