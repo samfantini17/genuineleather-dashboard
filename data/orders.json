@@ -1,9 +1,9 @@
 {
   "stats": {
-    "last_update": "2026-12-21T08:43:08.388812",
-    "total_orders": 376,
+    "last_update": "2026-12-21T18:49:57.905954",
+    "total_orders": 377,
     "orders_by_site": {
-      "IT": 284,
+      "IT": 285,
       "FR": 52,
       "ES": 26,
       "AT": 13,
@@ -11,7 +11,7 @@
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 37410.54000000001,
+      "IT": 37602.240000000005,
       "FR": 4028.4500000000003,
       "ES": 2469.0,
       "AT": 697.85,
@@ -14120,6 +14120,60 @@
           "quantity": 1,
           "price": 50.0,
           "total": 50.0
+        }
+      ]
+    },
+    {
+      "id": 98272,
+      "number": "IT-98272",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-20T02:41:00",
+      "date_completed": "2026-12-21T11:09:00",
+      "total": 191.7,
+      "subtotal": 213.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 21.3,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 88,
+        "first_name": "Branimira",
+        "last_name": "Georgieva",
+        "email": "brany_g@mail.bg",
+        "city": "Slanchev brjag",
+        "country": "BG"
+      },
+      "items": [
+        {
+          "product_id": 85947,
+          "name": "Borsa a Mano IT JEWEL - Nero",
+          "sku": "8051978503064",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 175.5,
+          "total": 175.5
+        },
+        {
+          "product_id": 88604,
+          "name": "Portafoglio piccolo simpatico Enrico Coveri - Beige",
+          "sku": "EC113F-BEIGE",
+          "brand": "Enrico Coveri",
+          "quantity": 1,
+          "price": 16.2,
+          "total": 16.2
+        },
+        {
+          "product_id": 98188,
+          "name": "Portafoglio unisex in vera pelle Fantini Pelletteria SAN MINIATO - Marrone",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
         }
       ]
     }
