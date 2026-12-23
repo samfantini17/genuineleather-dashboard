@@ -1,9 +1,9 @@
 {
   "stats": {
-    "last_update": "2026-12-23T08:38:34.485530",
-    "total_orders": 380,
+    "last_update": "2026-12-23T16:28:09.565983",
+    "total_orders": 383,
     "orders_by_site": {
-      "IT": 287,
+      "IT": 290,
       "FR": 52,
       "ES": 27,
       "AT": 13,
@@ -11,7 +11,7 @@
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 37887.44,
+      "IT": 38189.54,
       "FR": 4028.4500000000003,
       "ES": 2520.3,
       "AT": 697.85,
@@ -14282,6 +14282,114 @@
           "quantity": 1,
           "price": 51.3,
           "total": 51.3
+        }
+      ]
+    },
+    {
+      "id": 98309,
+      "number": "IT-98309",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-22T18:15:15",
+      "date_completed": "2026-12-23T13:31:31",
+      "total": 103.5,
+      "subtotal": 115.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 11.5,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Federica",
+        "last_name": "Iacovacci",
+        "email": "iacovaccifederica@yahoo.it",
+        "city": "Terracina",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 4289,
+          "name": "Borsa con manico ad anelli EBA - Nero",
+          "sku": "8051978491934",
+          "brand": "Ermanno Scervino",
+          "quantity": 1,
+          "price": 103.5,
+          "total": 103.5
+        }
+      ]
+    },
+    {
+      "id": 98310,
+      "number": "IT-98310",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-22T21:12:01",
+      "date_completed": "2026-12-23T12:53:13",
+      "total": 69.0,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Eleonora",
+        "last_name": "Tassi",
+        "email": "lolat89@hotmail.it",
+        "city": "Palombara Sabina",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 97424,
+          "name": "Portafoglio Braccialini BASIC Grande - Marrone",
+          "sku": "8052991235888",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 69.0,
+          "total": 69.0
+        }
+      ]
+    },
+    {
+      "id": 98311,
+      "number": "IT-98311",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-22T23:09:29",
+      "date_completed": "2026-12-23T12:47:05",
+      "total": 129.6,
+      "subtotal": 144.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 14.4,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 91,
+        "first_name": "Cinzia",
+        "last_name": "Bulleri",
+        "email": "bullericinzia74@gmail.com",
+        "city": "Ponte All'ania",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 93563,
+          "name": "Borsa a Mano Braccialini AMY BIJOUX Piccola - Nero",
+          "sku": "8052991271985",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 129.6,
+          "total": 129.6
         }
       ]
     }
