@@ -1,19 +1,19 @@
 {
   "stats": {
-    "last_update": "2026-12-23T01:39:20.725114",
-    "total_orders": 377,
+    "last_update": "2026-12-23T08:38:34.485530",
+    "total_orders": 380,
     "orders_by_site": {
-      "IT": 285,
+      "IT": 287,
       "FR": 52,
-      "ES": 26,
+      "ES": 27,
       "AT": 13,
       "CH": 0,
       "BE": 1
     },
     "revenue_by_site": {
-      "IT": 37602.240000000005,
+      "IT": 37887.44,
       "FR": 4028.4500000000003,
-      "ES": 2469.0,
+      "ES": 2520.3,
       "AT": 697.85,
       "CH": 0,
       "BE": 32.0
@@ -14174,6 +14174,114 @@
           "quantity": 1,
           "price": 0.0,
           "total": 0.0
+        }
+      ]
+    },
+    {
+      "id": 98206,
+      "number": "IT-98206",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-13T21:00:29",
+      "date_completed": "2026-12-23T09:47:53",
+      "total": 232.2,
+      "subtotal": 258.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 25.8,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "ELENA",
+        "last_name": "KARAGIORGAS",
+        "email": "dolel@hotmail.com",
+        "city": "ATHENS",
+        "country": "GR"
+      },
+      "items": [
+        {
+          "product_id": 95742,
+          "name": "Borsa a Mano Alviero Martini NIGHTFALL GEO – Nero",
+          "sku": "190659025025",
+          "brand": "Alviero Martini",
+          "quantity": 1,
+          "price": 232.2,
+          "total": 232.2
+        }
+      ]
+    },
+    {
+      "id": 98312,
+      "number": "IT-98312",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-23T09:03:40",
+      "date_completed": "2026-12-23T09:45:52",
+      "total": 53.0,
+      "subtotal": 47.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Hanna",
+        "last_name": "Smiichyk",
+        "email": "hannasmiichyk@gmail.com",
+        "city": "San Giovanni Valdarno",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 2546,
+          "name": "Portafoglio in pelle con portamonete TOSCANA - Nero",
+          "sku": "FNTN-04-1",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 47.0,
+          "total": 47.0
+        }
+      ]
+    },
+    {
+      "id": 95819,
+      "number": "ES-95819",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-22T18:59:44",
+      "date_completed": "2026-12-23T09:43:52",
+      "total": 51.3,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 2.7,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Silvia",
+        "last_name": "Herrero",
+        "email": "herrerosilvia99@gmail.com",
+        "city": "Zaragoza",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92655,
+          "name": "Cartera clásica de piel para hombre con monedero - Marrón Oscuro",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 51.3,
+          "total": 51.3
         }
       ]
     }
