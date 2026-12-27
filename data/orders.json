@@ -1,22 +1,22 @@
 {
   "stats": {
-    "last_update": "2026-12-27T12:00:19.448980",
-    "total_orders": 383,
+    "last_update": "2026-12-27T17:59:40.563732",
+    "total_orders": 390,
     "orders_by_site": {
-      "IT": 290,
-      "FR": 52,
-      "ES": 27,
+      "IT": 293,
+      "FR": 54,
+      "ES": 28,
       "AT": 13,
       "CH": 0,
-      "BE": 1
+      "BE": 2
     },
     "revenue_by_site": {
-      "IT": 38189.54,
-      "FR": 4028.4500000000003,
-      "ES": 2520.3,
+      "IT": 38503.54,
+      "FR": 4128.450000000001,
+      "ES": 2572.3,
       "AT": 697.85,
       "CH": 0,
-      "BE": 32.0
+      "BE": 67.9
     }
   },
   "orders": [
@@ -14390,6 +14390,258 @@
           "quantity": 1,
           "price": 129.6,
           "total": 129.6
+        }
+      ]
+    },
+    {
+      "id": 98318,
+      "number": "IT-98318",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-25T19:46:12",
+      "date_completed": "2026-12-27T14:10:03",
+      "total": 69.0,
+      "subtotal": 69.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Manuela",
+        "last_name": "Busca",
+        "email": "manuelabusca@libero.it",
+        "city": "Cernusco sul naviglio",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 97493,
+          "name": "Portafoglio Braccialini CARTOLINE Milano - Multicolore",
+          "sku": "8052991242589",
+          "brand": "Braccialini",
+          "quantity": 1,
+          "price": 69.0,
+          "total": 69.0
+        }
+      ]
+    },
+    {
+      "id": 98317,
+      "number": "IT-98317",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-23T22:11:25",
+      "date_completed": "2026-12-27T14:09:02",
+      "total": 165.0,
+      "subtotal": 165.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Angela",
+        "last_name": "Fascillo",
+        "email": "angy8923@gmail.com",
+        "city": "Barletta",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 4228,
+          "name": "Borsa tonda IT JEWEL - Nero",
+          "sku": "8051978451136",
+          "brand": "Cromia",
+          "quantity": 1,
+          "price": 165.0,
+          "total": 165.0
+        }
+      ]
+    },
+    {
+      "id": 98320,
+      "number": "IT-98320",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-26T19:38:55",
+      "date_completed": "2026-12-27T14:06:52",
+      "total": 80.0,
+      "subtotal": 80.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "Agnese",
+        "last_name": "Ricotta",
+        "email": "agnese.ricotta@gmail.com",
+        "city": "Roma",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 10418,
+          "name": "FINANCIER Esclusivo portafogli in pelle zip around - Cognac",
+          "sku": "8054383737420",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 80.0,
+          "total": 80.0
+        }
+      ]
+    },
+    {
+      "id": 97193,
+      "number": "FR-97193",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-27T12:52:09",
+      "date_completed": "2026-12-27T15:18:32",
+      "total": 54.0,
+      "subtotal": 54.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 24,
+        "first_name": "Marie-Antoinette",
+        "last_name": "AMEGAN",
+        "email": "mantoinette.amegan1@gmail.com",
+        "city": "Paris",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 93881,
+          "name": "Portefeuille homme classique en cuir avec porte-monnaie - Marron foncé",
+          "sku": "25212-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 54.0,
+          "total": 54.0
+        }
+      ]
+    },
+    {
+      "id": 97192,
+      "number": "FR-97192",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-25T17:05:15",
+      "date_completed": "2026-12-27T15:16:20",
+      "total": 46.0,
+      "subtotal": 46.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Lilly",
+        "last_name": "Luquet",
+        "email": "luquet.lilly@gmail.com",
+        "city": "Mehun-Sur-Yevre",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 97136,
+          "name": "Portefeuille homme fin en cuir avec porte-cartes - Marron foncé",
+          "sku": "252013-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 46.0,
+          "total": 46.0
+        }
+      ]
+    },
+    {
+      "id": 95822,
+      "number": "ES-95822",
+      "site": "ES",
+      "site_name": "Spagna",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-25T14:22:42",
+      "date_completed": "2026-12-27T15:20:28",
+      "total": 52.0,
+      "subtotal": 52.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Amaya",
+        "last_name": "Bravo",
+        "email": "amaya.bravo@gmail.com",
+        "city": "Navalcarnero",
+        "country": "ES"
+      },
+      "items": [
+        {
+          "product_id": 92610,
+          "name": "Cartera de piel para hombre con cierre de botón - Marrón Oscuro",
+          "sku": "25202-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 52.0,
+          "total": 52.0
+        }
+      ]
+    },
+    {
+      "id": 97296,
+      "number": "BE-97296",
+      "site": "BE",
+      "site_name": "Belgio",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-27T11:14:32",
+      "date_completed": "2026-12-27T15:13:34",
+      "total": 35.9,
+      "subtotal": 35.9,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Kredietkaart of debetkaart",
+      "customer": {
+        "id": 0,
+        "first_name": "Pieter",
+        "last_name": "Heirman",
+        "email": "pieter.heirman@hotmail.com",
+        "city": "Berlare",
+        "country": "BE"
+      },
+      "items": [
+        {
+          "product_id": 758,
+          "name": "Portefeuille ZURIGO - Zwart",
+          "sku": "GL-09-1",
+          "brand": "Genuine Leather",
+          "quantity": 1,
+          "price": 35.9,
+          "total": 35.9
         }
       ]
     }
