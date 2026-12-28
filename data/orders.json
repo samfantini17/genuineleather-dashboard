@@ -1,12 +1,12 @@
 {
   "stats": {
-    "last_update": "2026-12-28T02:19:54.507715",
-    "total_orders": 390,
+    "last_update": "2026-12-28T10:14:57.504824",
+    "total_orders": 391,
     "orders_by_site": {
       "IT": 293,
       "FR": 54,
       "ES": 28,
-      "AT": 13,
+      "AT": 14,
       "CH": 0,
       "BE": 2
     },
@@ -14,7 +14,7 @@
       "IT": 38503.54,
       "FR": 4128.450000000001,
       "ES": 2572.3,
-      "AT": 697.85,
+      "AT": 805.85,
       "CH": 0,
       "BE": 67.9
     }
@@ -14642,6 +14642,60 @@
           "quantity": 1,
           "price": 35.9,
           "total": 35.9
+        }
+      ]
+    },
+    {
+      "id": 97343,
+      "number": "AT-97343",
+      "site": "AT",
+      "site_name": "Austria",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-25T16:53:48",
+      "date_completed": "2026-12-28T10:08:08",
+      "total": 108.0,
+      "subtotal": 120.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 12.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Zvonko",
+        "last_name": "Ilic",
+        "email": "zvonko.ilic@yahoo.com",
+        "city": "",
+        "country": "AT"
+      },
+      "items": [
+        {
+          "product_id": 12416,
+          "name": "Handtasche für besondere Anlässe KELLY - Bordeaux",
+          "sku": "FIR16D21",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 81.0,
+          "total": 81.0
+        },
+        {
+          "product_id": 88782,
+          "name": "Kleine vertikale Geldbörse aus Leder - Dunkelbraun",
+          "sku": "25207-TM",
+          "brand": "Satelia",
+          "quantity": 1,
+          "price": 27.0,
+          "total": 27.0
+        },
+        {
+          "product_id": 97267,
+          "name": "Unisex-Geldbörse aus Echtleder Fantini Pelletteria SAN MINIATO - Braun",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
         }
       ]
     }
