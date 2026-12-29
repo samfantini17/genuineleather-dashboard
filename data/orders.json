@@ -1,9 +1,9 @@
 {
   "stats": {
-    "last_update": "2026-12-29T03:56:50.029205",
-    "total_orders": 391,
+    "last_update": "2026-12-29T12:17:37.815417",
+    "total_orders": 392,
     "orders_by_site": {
-      "IT": 293,
+      "IT": 294,
       "FR": 54,
       "ES": 28,
       "AT": 14,
@@ -11,7 +11,7 @@
       "BE": 2
     },
     "revenue_by_site": {
-      "IT": 38503.54,
+      "IT": 38601.54,
       "FR": 4128.450000000001,
       "ES": 2572.3,
       "AT": 805.85,
@@ -14696,6 +14696,42 @@
           "quantity": 1,
           "price": 0.0,
           "total": 0.0
+        }
+      ]
+    },
+    {
+      "id": 98252,
+      "number": "IT-98252",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-16T12:36:43",
+      "date_completed": "2026-12-29T10:52:36",
+      "total": 98.0,
+      "subtotal": 98.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carta di credito o di debito",
+      "customer": {
+        "id": 0,
+        "first_name": "José Manuel",
+        "last_name": "Mejia",
+        "email": "josemanuelmejia88@gmail.com",
+        "city": "Alba",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 95854,
+          "name": "Portafoglio Alviero Martini MINI – Nocciola",
+          "sku": "193902674681",
+          "brand": "Alviero Martini",
+          "quantity": 1,
+          "price": 98.0,
+          "total": 98.0
         }
       ]
     }
