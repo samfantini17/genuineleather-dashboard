@@ -1,18 +1,18 @@
 {
   "stats": {
-    "last_update": "2026-12-30T16:55:50.188006",
-    "total_orders": 394,
+    "last_update": "2026-12-30T22:43:58.055164",
+    "total_orders": 396,
     "orders_by_site": {
-      "IT": 295,
-      "FR": 55,
+      "IT": 296,
+      "FR": 56,
       "ES": 28,
       "AT": 14,
       "CH": 0,
       "BE": 2
     },
     "revenue_by_site": {
-      "IT": 38760.54,
-      "FR": 4189.450000000001,
+      "IT": 38850.54,
+      "FR": 4442.750000000001,
       "ES": 2572.3,
       "AT": 805.85,
       "CH": 0,
@@ -14804,6 +14804,96 @@
           "quantity": 1,
           "price": 61.0,
           "total": 61.0
+        }
+      ]
+    },
+    {
+      "id": 98361,
+      "number": "IT-98361",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-30T14:12:02",
+      "date_completed": "2026-12-30T14:17:24",
+      "total": 90.0,
+      "subtotal": 90.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Adrian",
+        "last_name": "Penca",
+        "email": "pencaadrian1976@gmail.com",
+        "city": "05035",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 12536,
+          "name": "Borsa bauletto in pelle CASSANDRA - Panna",
+          "sku": "FIR20D19",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 90.0,
+          "total": 90.0
+        }
+      ]
+    },
+    {
+      "id": 97227,
+      "number": "FR-97227",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-30T15:45:44",
+      "date_completed": "2026-12-30T16:31:50",
+      "total": 253.3,
+      "subtotal": 298.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 44.7,
+      "payment_method": "ppcp-credit-card-gateway",
+      "payment_method_title": "Carte de crédit ou de débit",
+      "customer": {
+        "id": 0,
+        "first_name": "Amélie",
+        "last_name": "Guillot",
+        "email": "amelie.guillot@free.fr",
+        "city": "Marcq en Baroeul",
+        "country": "FR"
+      },
+      "items": [
+        {
+          "product_id": 11333,
+          "name": "ALESSIA Sac à bandoulière en cuir – Miel",
+          "sku": "8056147611427",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 186.15,
+          "total": 186.15
+        },
+        {
+          "product_id": 97109,
+          "name": "Portefeuille unisexe en cuir véritable Fantini Pelletteria SAN MINIATO - Marron",
+          "sku": "FREE-01",
+          "brand": "Fantini Pelletteria",
+          "quantity": 1,
+          "price": 0.0,
+          "total": 0.0
+        },
+        {
+          "product_id": 11247,
+          "name": "LILY Sac à bandoulière en cuir souple – Noir",
+          "sku": "8053830529243",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 67.15,
+          "total": 67.15
         }
       ]
     }
