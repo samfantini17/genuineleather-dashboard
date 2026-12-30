@@ -1,18 +1,18 @@
 {
   "stats": {
-    "last_update": "2026-12-30T01:30:42.938160",
-    "total_orders": 392,
+    "last_update": "2026-12-30T08:34:47.267256",
+    "total_orders": 394,
     "orders_by_site": {
-      "IT": 294,
-      "FR": 54,
+      "IT": 295,
+      "FR": 55,
       "ES": 28,
       "AT": 14,
       "CH": 0,
       "BE": 2
     },
     "revenue_by_site": {
-      "IT": 38601.54,
-      "FR": 4128.450000000001,
+      "IT": 38760.54,
+      "FR": 4189.450000000001,
       "ES": 2572.3,
       "AT": 805.85,
       "CH": 0,
@@ -14732,6 +14732,78 @@
           "quantity": 1,
           "price": 98.0,
           "total": 98.0
+        }
+      ]
+    },
+    {
+      "id": 98313,
+      "number": "IT-98313",
+      "site": "IT",
+      "site_name": "Italia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-23T11:14:44",
+      "date_completed": "2026-12-30T09:53:20",
+      "total": 159.0,
+      "subtotal": 159.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "cod",
+      "payment_method_title": "Pagamento alla consegna",
+      "customer": {
+        "id": 0,
+        "first_name": "Carmela",
+        "last_name": "Cortese",
+        "email": "cortese_karme@hotmail.com",
+        "city": "Adrano",
+        "country": "IT"
+      },
+      "items": [
+        {
+          "product_id": 95795,
+          "name": "Borsa a Tracolla Alviero Martini SOFT – Geo Classic",
+          "sku": "193902299716",
+          "brand": "Alviero Martini",
+          "quantity": 1,
+          "price": 159.0,
+          "total": 159.0
+        }
+      ]
+    },
+    {
+      "id": 97226,
+      "number": "FR-97226",
+      "site": "FR",
+      "site_name": "Francia",
+      "status": "completed",
+      "currency": "EUR",
+      "date_created": "2026-12-29T20:23:35",
+      "date_completed": "2026-12-30T09:59:32",
+      "total": 61.0,
+      "subtotal": 61.0,
+      "tax": 0.0,
+      "shipping": 0.0,
+      "discount": 0.0,
+      "payment_method": "ppcp-gateway",
+      "payment_method_title": "PayPal",
+      "customer": {
+        "id": 0,
+        "first_name": "Tero-Juhani",
+        "last_name": "Kojo",
+        "email": "kunaloop@gmail.com",
+        "city": "Lieto",
+        "country": "FI"
+      },
+      "items": [
+        {
+          "product_id": 96600,
+          "name": "Agenda hebdomadaire 2027 en cuir avec bloc-notes amovible - Marron foncé",
+          "sku": "8056977633507",
+          "brand": "Tuscany Leather",
+          "quantity": 1,
+          "price": 61.0,
+          "total": 61.0
         }
       ]
     }
